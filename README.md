@@ -33,7 +33,7 @@ Phnom Penh, Cambodia · **Open to internships, junior developer roles and freela
 | | |
 |---|---|
 | 💼 **Experience** | Software Engineering Intern at **Marketing Solutions Asia Ltd. (MSA)**. I built 2 production web apps there |
-| 🎓 **Education** | Engineering Degree in Information Technology, **Institute of Technology of Cambodia (ITC)** · Year 5, 2021 – 2026 |
+| 🎓 **Education** | Engineering Degree in Information Technology, **Institute of Technology of Cambodia (ITC)** · Year 5, 2022 – 2026 |
 | 🏅 **Honors** | **Grade A (និទ្ទេស A)** in Cambodia's National Bac II Exam, the highest national distinction |
 | 🛠️ **Core stack** | Vue 3 · React · Next.js · TypeScript · Python/FastAPI · PostgreSQL · Supabase · Tailwind CSS |
 | 🧩 **Strengths** | Turning business requirements into working systems: UI/UX, database design, security (RLS, RBAC), integrations |
