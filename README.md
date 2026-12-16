@@ -1,376 +1,154 @@
-# 👋 Hi, I'm Neth Tithyarita (Rita)
+<!--
+  TO FINISH (these HTML comments are invisible on GitHub; delete this block when done):
+  [ ] Save screenshots in assets/ as: caas.gif, ads-board.png, rean-lek-khmer.gif
+      then remove the comment markers around the 3 <img> lines below
+  [ ] Put your CV in this repo as assets/Neth-Tithyarita-CV.pdf, then un-comment the CV badge
+  [ ] Add one real number to CAAS and to Ads Board (users, time saved, assets handled)
+  [ ] Add internship dates in the Experience section
+-->
 
-### Full-Stack Developer | Software Engineer | Aspiring AI Engineer
+<div align="center">
 
-**Building meaningful digital solutions through technology, creativity, and continuous learning.**
+# Hi, I'm Rita 👋
 
-I'm a passionate Full-Stack Developer from Cambodia with experience in developing web applications, business management systems, and user-centered digital solutions.
+### Neth Tithyarita · Full-Stack Developer · Final-year IT Engineering student at ITC
 
-Currently, I work at **Marketing Solutions Asia Ltd. (MSA)** as a Full-Stack Developer while pursuing my Bachelor's degree in Information and Communication Technology at the **Institute of Technology of Cambodia (ITC)**.
+I build web apps that solve real problems, from UI design and database design through to deployment.<br/>
+Phnom Penh, Cambodia · **Open to internships, junior developer roles and freelance projects**
 
-My development journey combines frontend engineering, backend development, database management, and UI/UX design. I enjoy understanding real-world problems, transforming requirements into functional systems, and building applications that make everyday work easier.
+<br/>
 
-I'm also interested in Artificial Intelligence and Machine Learning, and I aspire to become an AI Engineer in the future.
+<a href="https://tithyarita-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-DB668A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/neth-tithyarita-83988b335"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:neth.tithyarita12345@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://t.me/tithyarita"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<!-- <a href="assets/Neth-Tithyarita-CV.pdf"><img src="https://img.shields.io/badge/Download_CV-10B981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV"/></a> -->
 
----
-
-# 📌 Table of Contents
-
-- About Me
-- Professional Experience
-- Education
-- Technical Skills
-- Featured Projects
-- Other Projects
-- What I'm Learning
-- Development Philosophy
-- GitHub Statistics
-- Let's Connect
-
----
-
-# 👩‍💻 About Me
-
-- 💼 **Current Position:** Full-Stack Developer at Marketing Solutions Asia Ltd. (MSA).
-- 🎓 **Education:** Bachelor's Degree in Information and Communication Technology.
-- 🏫 **University:** Institute of Technology of Cambodia (ITC).
-- 📍 **Location:** Phnom Penh, Cambodia.
-- 💻 **Main Focus:** Full-Stack Web Development and Software Engineering.
-- 🤖 **Future Goal:** AI Engineering and Machine Learning.
-- 🌱 **Currently Exploring:** Deep Learning, Computer Vision, and AI-powered applications.
-- 🎨 **Additional Interest:** UI/UX Design and creating intuitive user experiences.
-
-### What I Enjoy Doing
-
-- Developing responsive and user-friendly web applications.
-- Designing and implementing database structures.
-- Building RESTful APIs and backend services.
-- Developing internal business management systems.
-- Analyzing requirements and solving technical problems.
-- Improving application performance, usability, and maintainability.
-- Exploring new technologies and learning through practical projects.
+</div>
 
 ---
 
-# 💼 Professional Experience
+## ⚡ At a Glance
 
-## Full-Stack Developer
-**Marketing Solutions Asia Ltd. (MSA)** | Phnom Penh, Cambodia
-
-**2025 – Present**
-
-Working on web applications and internal business systems, contributing to different stages of software development.
-
-**Responsibilities and Contributions:**
-
-- Develop and maintain frontend interfaces and backend functionalities.
-- Translate business requirements into practical technical solutions.
-- Design and integrate database structures and application services.
-- Develop and integrate RESTful APIs.
-- Debug, test, and improve existing application features.
-- Monitor systems and provide technical support.
-- Collaborate with team members to deliver software solutions.
-- Support junior developers with debugging, testing, and implementation guidance.
-- Participate in improving application usability and system reliability.
-
-**Professional Growth:**
-
-Progressed through different development responsibilities, from UX/UI design and frontend development to full-stack development.
-
----
-
-# 🎓 Education
-
-## Institute of Technology of Cambodia (ITC)
-
-**Bachelor's Degree in Information and Communication Technology**
-
-2022 – 2027 (Expected)
-
-Relevant areas of study and interest:
-
-- Programming and Software Development
-- Data Structures and Algorithms
-- Database Management Systems
-- Web Application Development
-- Computer Networks
-- Information Systems
-- Artificial Intelligence
-- Machine Learning
-- Software Engineering
-
----
-
-# 🛠️ Technical Skills
-
-I work with different technologies across frontend development, backend engineering, databases, and software development tools.
-
-## Programming Languages
-
-| Language | Areas of Application |
+| | |
 |---|---|
-| JavaScript | Frontend and Backend Development |
-| TypeScript | Type-safe Application Development |
-| Python | Backend Development and AI/ML |
-| Java | Object-Oriented Programming and Backend Development |
-| SQL | Database Design and Querying |
-
-## Frontend Development
-
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- TypeScript
-- Vue.js 3
-- React.js
-- Next.js
-- Pinia
-- Responsive Web Design
-- UI/UX Implementation
-
-## Backend Development
-
-- Python
-- FastAPI
-- Java
-- Spring Boot
-- RESTful API Development
-- Authentication and Authorization
-- Backend Integration
-
-## Database & Backend Services
-
-- PostgreSQL
-- MySQL
-- Supabase
-- Firebase
-- Database Design
-- Database Normalization
-- Row Level Security (RLS)
-
-## Development Tools & Platforms
-
-- Git
-- GitHub
-- VS Code
-- Figma
-- Vercel
-- Postman
-- Linux
-- AWS Academy
-
-## Areas of Interest
-
-- Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Data Engineering
-- Software Architecture
-- Cloud Computing
+| 💼 **Experience** | Software Engineering Intern at **Marketing Solutions Asia Ltd. (MSA)**. I built 2 production web apps there |
+| 🎓 **Education** | Engineering Degree in Information Technology, **Institute of Technology of Cambodia (ITC)** · Year 5, 2021 – 2026 |
+| 🏅 **Honors** | **Grade A (និទ្ទេស A)** in Cambodia's National Bac II Exam, the highest national distinction |
+| 🛠️ **Core stack** | Vue 3 · React · Next.js · TypeScript · Python/FastAPI · PostgreSQL · Supabase · Tailwind CSS |
+| 🧩 **Strengths** | Turning business requirements into working systems: UI/UX, database design, security (RLS, RBAC), integrations |
+| 🌐 **Languages** | Khmer (native) · English (professional working proficiency) |
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-Here are some of the projects I've developed through professional work, academic studies, and personal exploration.
+### 🖼️ Creative Asset Approval System (CAAS)
+[**Live demo**](https://creative-asset-approval-system.vercel.app/) · [**Code**](https://github.com/tithyarita/creative-asset-approval-system-) · *Production app built during my MSA internship*
 
-## 1. Creative Asset Approval System (CAAS)
+<!-- <img src="assets/caas.gif" width="100%" alt="CAAS: submit, review and approve an asset, with a Telegram alert"/> -->
 
-**Full-Stack Web Application | Business Workflow Automation**
+A creative agency was approving designs over chat apps, email and shared folders. I built a single platform where designers submit assets, leads review them, and clients approve, all with a full version history.
 
-A web-based platform developed to improve the creative asset review and approval process within a company. It replaces fragmented communication through messaging applications, emails, and shared folders with a centralized workflow.
+- **Role-based access** for 4 roles (Admin, Creative Lead, Designer, Client), enforced in the database with PostgreSQL **Row Level Security**
+- **Review pipeline** (Draft → Under Review → Needs Revision → Approved) with inline annotations and feedback threads
+- **Telegram bot** sends instant alerts on every status change, and an **audit log** records every asset action
+- I owned it end to end: UI/UX, schema, auth, storage, workflow logic, testing and deployment
+<!-- - **Impact:** used by __ staff · approval time cut from __ to __ (add a real number) -->
 
-**Technologies:**
-Vue.js 3 · Pinia · Supabase · PostgreSQL · Vercel · Telegram Bot API
+`Vue 3` `Pinia` `Supabase` `PostgreSQL` `Telegram Bot API` `Tailwind CSS` `Vercel`
 
-**Key Features:**
-- Role-based access control for different user types.
-- Creative project and asset management.
-- Asset submission and approval workflows.
-- Asset versioning and revision history.
-- Image annotation and feedback.
-- Real-time notifications.
-- Telegram bot integration.
-- Database security using Row Level Security.
+### 📊 MSA Ads Board
+[**Live demo**](https://ads-board-roan.vercel.app/) · [**Code**](https://github.com/tithyarita/ads-board) · *Production app built during my MSA internship*
 
-**My Contributions:**
-Designed and implemented the full-stack application, including UI/UX, frontend development, database design, authentication, authorization, file management, workflow logic, and deployment.
+<!-- <img src="assets/ads-board.png" width="100%" alt="Ads Board campaign dashboard"/> -->
 
----
+The advertising team tracked billboard bookings in spreadsheets. I replaced them with a visual dashboard of billboard locations, client campaign bookings and media availability across Cambodia.
 
-## 2. Rean Lek Khmer
+- Campaign timeline with upcoming, active and completed statuses
+- Board catalog grouped by location and format, with a check that uploaded artwork matches each board's dimensions
+- Responsive, so the team can use it on-site from a phone
 
-**Educational Web Application | Academic Project**
+`Vue.js` `JavaScript` `REST API` `HTML5` `CSS3`
 
-An interactive Khmer educational platform designed to help students explore learning materials and practice different educational activities.
+### 🔢 Rean Lek Khmer
+[**Live demo**](https://rean-lek-khmer.ai.studio/) · *Year 5 capstone at ITC. I'm the lead full-stack developer and the creator*
 
-**Technologies:**
-Next.js · Python · FastAPI · Database · Storage · Google Analytics 4
+<!-- <img src="assets/rean-lek-khmer.gif" width="100%" alt="Tracing a Khmer numeral in Rean Lek Khmer"/> -->
 
-**Key Features:**
-- Khmer as the default language with English support.
-- Khmer numeral support.
-- Interactive learning activities.
-- Air-writing and tracing activities.
-- Mathematics games and learning tools.
-- Number conversion functionality.
-- Educational library with learning articles.
-- Student-friendly interface and navigation.
+There are very few modern tools for learning Khmer numerals. This is a bilingual (Khmer/English) learning platform for children and foreign learners.
 
-**My Contributions:**
-Contribute to application development, frontend implementation, backend integration, and educational functionality.
+- **Stroke-by-stroke tracing** on an HTML5 Canvas with real-time accuracy scoring
+- **Python FastAPI** service for numeral conversion (123 ↔ ១២៣) and progress scoring
+- Audio pronunciation, flashcards and mini-games
 
----
+`Next.js` `TypeScript` `Python` `FastAPI` `HTML5 Canvas` `Tailwind CSS`
 
-## 3. Family Store POS & Inventory Management System
+<details>
+<summary><b>More projects</b> (click to expand)</summary>
+<br/>
 
-**Business Application | Personal Project**
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **Women's Clothing Shop** | Mobile e-commerce app: catalog, size and color pickers, cart | Flutter · Dart | [Code](https://github.com/tithyarita/Project-Flutter_Woman-Cloth-Shop) |
+| **Library Borrowing System** | Loans, returns and automatic overdue fines on a normalized schema | Java · JDBC · MySQL | [Code](https://github.com/tithyarita/Project4-Library-Borrowing-and-Book-Tracking-System) |
+| **Khmer Organic Food** | Farm-to-consumer marketplace with organic certification badges (team project) | PHP · MySQL · Bootstrap | [Code](https://github.com/tithyarita/Khmer-organic-food-project) |
+| **Khmer Vegetable** | Vegetable catalog with search and filtering by type and province | JavaScript · HTML · CSS | [Demo](https://khmer-vegetable1222.netlify.app/) · [Code](https://github.com/tithyarita/khmer-vegetable) |
+| **Daily Expense Tracker** | Budget tracking with category charts and CSV/JSON export | JavaScript · Local Storage | [Code](https://github.com/tithyarita/Personal-daily-expense) |
+| **DayBloom** | Productivity dashboard: Pomodoro timer, deadline countdowns, habit tracking; works offline | React · TypeScript · Vite | — |
+| **Portfolio** | My personal site, with dark mode and a printable CV | React · TypeScript · Tailwind | [Live](https://tithyarita-portfolio.vercel.app/) |
 
-A point-of-sale and inventory management system designed to simplify daily retail operations for a family-owned store.
-
-**Technologies:**
-React.js · TypeScript · Supabase · PostgreSQL
-
-**Key Features:**
-- Product and category management.
-- Inventory and stock tracking.
-- Sales and transaction management.
-- Customer management.
-- Stock monitoring.
-- User authentication and authorization.
-- Database-driven business operations.
-
-**Project Goal:**
-Build a simple and practical business management solution that helps small retailers manage products, sales, and inventory more efficiently.
+</details>
 
 ---
 
-## 4. Ads Board
+## 💼 Experience
 
-**Web Application | Business Management**
+**Software Engineering Intern · Marketing Solutions Asia Ltd. (MSA)** · Phnom Penh <!-- · *Mon YYYY – Mon YYYY* -->
 
-A web application developed to manage and organize advertising-related information and business operations.
-
-**Technologies:**
-Add the actual technologies used in this project.
-
-**Focus Areas:**
-- Frontend development.
-- Data management.
-- Business-oriented application functionality.
-- User interface implementation.
+- Built **CAAS** and **Ads Board**, two internal web apps the agency uses in production
+- Designed PostgreSQL schemas, Row Level Security policies and role-based access for multiple user types
+- Integrated the Telegram Bot API through webhooks to automate team notifications
+- Tested, debugged and tuned performance for production deployment on Vercel
+- Started in UX/UI design, moved into frontend, and then worked full-stack
 
 ---
 
-## 5. Woman Cloth Shop
+## 🛠️ Tech Stack
 
-**Mobile Application | E-commerce**
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,react,nextjs,tailwind,vite" alt="Frontend"/>
 
-A Flutter-based mobile application developed for clothing shop and shopping-related functionality.
+**Backend & Data**<br/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,java,postgres,mysql,supabase,firebase" alt="Backend"/>
 
-**Technologies:**
-Flutter · Dart
-
-**Focus Areas:**
-- Mobile application development.
-- UI implementation.
-- Product presentation.
-- Shopping-related functionality.
+**Mobile · Tools · Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,git,github,vscode,figma,postman,vercel,aws" alt="Tools"/>
 
 ---
 
-# 💻 Other Projects
+## 🌱 Currently Learning
 
-Some additional projects I've worked on:
-
-| Project | Description | Technologies |
-|---|---|---|
-| Khmer Organic Food | Organic food-related web application | Add actual stack |
-| Khmer Vegetable | Vegetable-related web application | Add actual stack |
-| Library Tracking System | Library management application | Add actual stack |
-| Expense Tracker | Personal expense tracking application | React, Firebase |
-| DayBloom | Personal productivity and planning PWA | Add actual stack |
+- **Backend:** async FastAPI microservices and advanced PostgreSQL (security, query optimization)
+- **Frontend:** Next.js 15 architecture with Server Components and streaming
+- **AI/ML:** classification, pattern recognition, and a stroke-detection engine for Rean Lek Khmer
 
 ---
 
-# 📚 Currently Learning & Exploring
+## 📊 GitHub Activity
 
-Technology is constantly evolving, and I believe continuous learning is an important part of becoming a better software engineer.
-
-My current learning interests include:
-
-### Artificial Intelligence & Machine Learning
-- Understanding machine learning algorithms.
-- Classification and regression.
-- Model evaluation and performance metrics.
-- Confusion matrix, precision, recall, and F1-score.
-- Overfitting, underfitting, and model validation.
-- Deep Learning fundamentals.
-
-### Computer Vision & Deep Learning
-- Understanding Convolutional Neural Networks (CNN).
-- Image classification.
-- Image preprocessing.
-- Exploring practical computer vision applications.
-
-### Software Engineering
-- Clean code and maintainable architecture.
-- API design and integration.
-- Database optimization.
-- Application security.
-- Testing and debugging.
-- Scalable application development.
-
-### Cloud & DevOps
-- Cloud computing fundamentals.
-- AWS services and deployment.
-- CI/CD concepts.
-- Application monitoring and maintenance.
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tithyarita&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tithyarita&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</div>
 
 ---
 
-# 🧠 My Development Philosophy
+<div align="center">
 
-I believe software development is more than writing code.
+### 🤝 Let's build something together
 
-A good application should solve a real problem, provide a great user experience, protect user data, and remain maintainable as it grows.
+Open to **internships, junior developer roles, freelance projects and collaborations**.<br/>
+Email me at **[neth.tithyarita12345@gmail.com](mailto:neth.tithyarita12345@gmail.com)** or message me on **[Telegram](https://t.me/tithyarita)**.
 
-My approach to development:
-
-1. **Understand the Problem** – Identify user needs and business requirements.
-2. **Plan the Solution** – Design the system architecture and database structure.
-3. **Build with Purpose** – Develop clean, functional, and user-friendly applications.
-4. **Test and Improve** – Identify bugs, validate functionality, and improve performance.
-5. **Keep Learning** – Explore new technologies and continuously improve engineering skills.
-
----
-
-# 📊 GitHub Statistics
-
-![Rita's GitHub Stats](https://github-readme-stats.vercel.app/api?username=tithyarita&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tithyarita&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=tithyarita&theme=tokyonight&hide_border=true)
-
----
-
-# 🤝 Let's Connect!
-
-I'm always interested in connecting with developers, learning from others, collaborating on meaningful projects, and exploring new opportunities in software development and AI.
-
-- **GitHub:** https://github.com/tithyarita
-- **LinkedIn:** [Your LinkedIn Profile]
-- **Email:** [Your Professional Email]
-- **Portfolio:** [Your Portfolio Website]
-
-Feel free to explore my repositories and projects!
-
----
-
-### ✨ A Little Reminder
-
-*"Great things are built one line of code at a time. Keep learning, keep building, and never stop growing."*
-
-**Thank you for visiting my GitHub profile!** 💗
+</div>
